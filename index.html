@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SmartCart 🛍️</h1>
+    <input type="text" id="search"
+    placeholder="Search products..." oninput="searchProducts()">
+    <button onclick="showCart()">🛒 Cart (<span id="count">0</span>)</button>
+</header>
+
+<section class="hero">
+    <h2>Welcome to Smart Shopping!</h2>
+    <p>Discover amazing products at best prices.</p>
+    <button onclick="document.getElementById('products').scrollIntoView()">
+        Shop Now
+    </button>
+</section>
+
+<h2 class="heading">Our Products</h2>
+
+<div class="categories">
+    <button onclick="filterProducts('All')">All</button>
+    <button onclick="filterProducts('Electronics')">Electronics</button>
+    <button onclick="filterProducts('Fashion')">Fashion</button>
+    <button onclick="filterProducts('Accessories')">Accessories</button>
+</div>
+
+<section id="products" class="products"></section>
+
+<div id="cartBox" class="cart">
+    <h2>🛒 Your Shopping Cart</h2>
+    <div id="cartItems"></div>
+    <h3 id="total">Total: ₹0</h3>
+    <button onclick="checkout()">Checkout</button>
+    <button onclick="closeCart()">Close</button>
+</div>
+
+<footer>
+    <p>© 2026 SmartCart | Online Shopping Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
